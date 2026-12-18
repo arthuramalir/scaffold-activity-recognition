@@ -1,0 +1,16 @@
+model,fold,head,term,weight
+text_recalibrated,full_train,component,text,1.926716834813495
+text_recalibrated,full_train,direction,text,1.8564002553759271
+text_recalibrated,full_train,direction,intercept,-0.07034083288174593
+unrestricted_independent_no_mocap,full_train,component,text,1.7541592517727655
+unrestricted_independent_no_mocap,full_train,component,exo,0.8366158799898133
+unrestricted_independent_no_mocap,full_train,direction,text,1.8539639757089794
+unrestricted_independent_no_mocap,full_train,direction,exo,0.05812043305500265
+unrestricted_independent_no_mocap,full_train,direction,intercept,-0.0713518356237647
+unrestricted_independent,full_train,component,text,1.6596414620873912
+unrestricted_independent,full_train,component,exo,0.7522241198442114
+unrestricted_independent,full_train,component,mocap,0.24094490915474945
+unrestricted_independent,full_train,direction,text,1.8539728726977573
+unrestricted_independent,full_train,direction,exo,0.0580748772311831
+unrestricted_independent,full_train,direction,mocap,0.00798732986901382
+unrestricted_independent,full_train,direction,intercept,-0.07148142078935978
