@@ -1,0 +1,9 @@
+,dismantle_scaffold_frames,erect_scaffold_frames,install_caster_wheel,install_cross_braces,install_platform_planks,remove_caster_wheels,remove_cross_braces,remove_platform_planks
+dismantle_scaffold_frames,2,2,0,0,0,0,0,0
+erect_scaffold_frames,2,7,2,0,0,0,0,0
+install_caster_wheel,0,2,13,0,0,2,0,0
+install_cross_braces,0,2,1,13,0,0,2,0
+install_platform_planks,0,1,0,0,9,0,0,0
+remove_caster_wheels,0,0,4,0,0,7,0,0
+remove_cross_braces,2,1,0,3,0,1,5,0
+remove_platform_planks,0,0,0,0,2,0,0,4
